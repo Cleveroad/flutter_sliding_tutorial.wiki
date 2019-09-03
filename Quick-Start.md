@@ -65,5 +65,4 @@ SlidingIndicator(
 )
 ```
 You can see our example [here].
-[here]: https://github.com/Cleveroad/flutter_sliding_tutorial/tree/master/sample
-Collapse
+[here]: https://github.com/Cleveroad/flutter_sliding_tutorial/tree/master/example
