@@ -6,7 +6,7 @@ dependencies:
 ```
 In your library add the following import:
 ```dart
-import 'package:flutter_sliding_tutorial/flutter_staggered_grid_view.dart';
+import 'package:flutter_sliding_tutorial/flutter_sliding_tutorial.dart';
 ```
 Then the first thing you need is to create a PageView.
 ```dart
