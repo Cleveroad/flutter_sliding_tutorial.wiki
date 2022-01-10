@@ -38,7 +38,7 @@ PageView(
 ```
 if you need an animated background color, you must wrap the PageView page and pass the PageController and the number of pages
 ```dart
-AnimatedColorBackground(
+AnimatedBackgroundColor(
         pageController: _pageController,
         pageCount: widget.pageCount,
         /// you can use your own color list for page background
